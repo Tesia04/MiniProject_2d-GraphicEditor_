@@ -1,0 +1,58 @@
+PROMPT 1:
+Design and implement a menu-driven 2D Graphics Editor in C using a 2D character array as the drawing canvas. The canvas should initially be filled with '_' and graphical objects should be drawn using '*'. The editor should support drawing circles, rectangles, lines, and triangles. It should also allow adding, deleting, and modifying objects.
+
+RESPONSE:
+Provided a complete project structure including:
+- Canvas implementation using a 2D character array
+- Shape data structures
+- Rectangle drawing function
+- Line drawing function
+- Triangle drawing function
+- Circle drawing function
+- Add object functionality
+- Delete object functionality
+- Modify object functionality
+- Menu-driven interface
+
+--------------------------------------------------
+
+PROMPT 2:
+The compiler shows:
+error: no 'operator--(int)' declared for postfix '--'
+
+RESPONSE:
+The issue was caused by using:
+
+s.type--;
+
+where s.type is an enum. The fix was:
+
+int choice;
+scanf("%d", &choice);
+s.type = (ShapeType)(choice - 1);
+
+--------------------------------------------------
+
+PROMPT 3:
+gcc is not recognized as an internal or external command.
+
+RESPONSE:
+Explained how to install GCC using MSYS2 and add:
+
+C:\msys64\ucrt64\bin
+
+to the Windows PATH variable.
+
+--------------------------------------------------
+
+PROMPT 4:
+Give me a README file for this project.
+
+RESPONSE:
+Generated a complete README.md including:
+- Project description
+- Features
+- Data structures
+- Compilation instructions
+- Running instructions
+- Sample execution
